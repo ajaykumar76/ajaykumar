@@ -1,9 +1,9 @@
 # Ajay Kumar S.
 ### Cybersecurity Analyst | Vulnerability Assessment | SOC Operations | AI Security
 
-I am a cybersecurity professional with experience in vulnerability assessment, web application security testing, infrastructure penetration testing, SOC monitoring and incident investigation. I am currently pursuing an MSc in IT Management & Cybersecurity at GBS Malta and building practical projects across security engineering, AI security and information security governance.
+Cybersecurity professional with experience in vulnerability assessment, web application security testing, infrastructure penetration testing, SOC monitoring and incident investigation. Currently pursuing an MSc in IT Management & Cybersecurity at GBS Malta while developing independent projects in security engineering, AI security and information security governance.
 
-My portfolio focuses on demonstrable work, transparent evaluation and clear limitations. Projects labelled **simulation**, **research** or **in development** should be read accordingly; they are not claims of production deployment or client delivery.
+This portfolio distinguishes professional experience from independent experiments, educational simulations and software under development. Project results are reported with their evaluation context and limitations.
 
 ---
 
@@ -19,51 +19,45 @@ My portfolio focuses on demonstrable work, transparent evaluation and clear limi
 
 ## Technical areas
 
-- **Security testing:** Nessus, Burp Suite, vulnerability assessment, web application testing
-- **Security operations:** Splunk, IBM QRadar, SentinelOne, alert monitoring and investigation
-- **Engineering:** Python, FastAPI, SQL, REST APIs, Docker, Next.js
-- **AI security:** prompt-injection testing, LLM security evaluation, MCP security experiments
-- **Governance and risk:** ISO/IEC 27001, ISO/IEC 42001 concepts, NIST AI RMF
+| Area | Tools and topics |
+|---|---|
+| Security testing | Nessus, Burp Suite, vulnerability assessment, web application testing |
+| Security operations | Splunk, IBM QRadar, SentinelOne, alert monitoring and investigation |
+| Engineering | Python, FastAPI, SQL, REST APIs, Docker, Next.js |
+| AI security | Prompt-injection testing, LLM security evaluation, MCP security experiments |
+| Governance and risk | ISO/IEC 27001, ISO/IEC 42001 concepts, NIST AI RMF |
 
 ## Featured projects
 
-### ITHRAVEX — Cybersecurity detection product
-**Status: In development**
-
-A developing cybersecurity application with a FastAPI backend and Next.js frontend. Current work includes a URL phishing-detection API, model integration, authentication and application foundations.
-
-- [ITHRAVEX repository](https://github.com/ajaykumar76/ITHRAVEX)
-- Early-stage software; not represented as a production-ready security service or commercially validated product.
-
 ### AI Security & Governance Lab
-Practical experiments covering prompt-injection testing, local LLM security evaluation, secure MCP development and synthetic smart-contract threat analysis.
+Controlled experiments covering prompt-injection testing, Garak-based local LLM assessment, threat modelling, secure MCP development and synthetic smart-contract source analysis.
 
-- [Repository](https://github.com/ajaykumar76/ai-security-governance-lab)
-
-### Wazuh Triage Agent with Guardrails and Evaluation
-A human-in-the-loop experiment using Wazuh alerts and a local LLM to explore alert triage, guardrails and evaluation. It uses a small synthetic alert set; results are not evidence of generalised detection performance or production readiness.
-
-- [Repository](https://github.com/ajaykumar76/wazuh-triage-agent-with-guardrails-and-evaluation)
-
-### HDFS Log Anomaly Detection
-An experimental comparison of event-count anomaly detection and an LSTM-based approach using HDFS log data. The project documents evaluation limitations, including test-set threshold tuning, which can make reported results optimistic.
-
-- [Repository](https://github.com/ajaykumar76/hdfs-log-anomaly-detection)
+[View repository](https://github.com/ajaykumar76/ai-security-governance-lab)
 
 ### CIC-IDS2017 Honest Evaluation
-A machine-learning evaluation project focused on documenting methodology and interpreting intrusion-detection results carefully.
+Examines how random train/test splits can inflate intrusion-detection metrics compared with more time-aware and attack-family-aware evaluation. Documents dataset limitations and feature-ablation findings.
 
-- [Repository](https://github.com/ajaykumar76/cic-ids2017-honest-eval)
+[View repository](https://github.com/ajaykumar76/cic-ids2017-honest-eval)
+
+### Human-in-the-Loop SIEM Alert Triage
+A Wazuh and local-LLM experiment with deterministic guardrails and analyst approval. Evaluation uses a small synthetic alert set; the reported results are not evidence of production detection performance.
+
+[View repository](https://github.com/ajaykumar76/wazuh-triage-agent-with-guardrails-and-evaluation)
+
+### HDFS Log Anomaly Detection
+Compares event-count anomaly detection with an LSTM-based sequence approach on HDFS logs. The README explicitly documents test-set threshold tuning, which makes the reported tuned results optimistic.
+
+[View repository](https://github.com/ajaykumar76/hdfs-log-anomaly-detection)
 
 ### Simulated ISO/IEC 27001 ISMS Portfolio
-A fictional healthcare SaaS case study demonstrating structured ISMS documentation, risk assessment, Statement of Applicability work and evidence mapping. This is an educational simulation, not a real client ISMS, certification audit or statement of organisational compliance.
+A fictional healthcare SaaS case study covering draft ISMS scope, asset inventory, risk records, Statement of Applicability preparation, evidence planning and simulated audit/CAPA documentation. It is not a real client engagement or operational ISMS.
 
-- [Repository](https://github.com/ajaykumar76/simulated-iso-27001-isms-portfolio)
+[View repository](https://github.com/ajaykumar76/simulated-iso-27001-isms-portfolio)
 
-### AI Phishing Detector
-A machine-learning project exploring phishing detection. Model results are dataset- and evaluation-specific; they should not be interpreted as production detection guarantees.
+### AI Phishing & Spam Detection
+An experimental project with separate email-spam and URL-phishing classification tasks. Spam classification is not represented as phishing-email detection; model performance must be interpreted using the dataset and evaluation details.
 
-- [Repository](https://github.com/ajaykumar76/ai-phishing-detector)
+[View repository](https://github.com/ajaykumar76/ai-phishing-detector)
 
 ## Education
 
@@ -77,11 +71,12 @@ A machine-learning project exploring phishing detection. Model results are datas
 
 ## Portfolio integrity
 
-- Work experience describes professional responsibilities.
-- Project repositories may contain independent experiments, educational simulations or software still under development.
-- Simulation documents do not establish real-world implementation, control effectiveness, certification or audit outcomes.
-- Model metrics are meaningful only in the context of their dataset, split, threshold-selection method and evaluation design.
+- Professional experience is separated from independent project work.
+- Simulated ISMS and AI governance records are educational case studies, not real audits or client implementations.
+- Proposed controls, draft records and simulated test outcomes are not described as implemented or independently verified.
+- Model metrics are dataset- and methodology-specific. They are not guarantees of real-world detection performance.
+- Products under local development are not presented as publicly available or production-ready services.
 
 ## Connect
 
-- [GitHub profile](https://github.com/ajaykumar76)
+- [GitHub repositories](https://github.com/ajaykumar76?tab=repositories)
