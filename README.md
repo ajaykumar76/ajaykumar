@@ -1,5 +1,5 @@
 # Ajay Kumar S.
-### Cybersecurity Analyst | Vulnerability Assessment | SOC Operations | AI Security
+### Cybersecurity Analyst | Security Engineering | AI Security & Governance
 
 Cybersecurity professional with experience in vulnerability assessment, web application security testing, infrastructure penetration testing, SOC monitoring and incident investigation. Currently pursuing an MSc in IT Management & Cybersecurity at GBS Malta while developing independent projects in security engineering, AI security and information security governance.
 
@@ -17,15 +17,27 @@ This portfolio distinguishes professional experience from independent experiment
 - Supported SOC monitoring and incident investigation.
 - Worked on SOX-related vulnerability assessment and security control testing activities.
 
-## Technical areas
+## Featured product
 
-| Area | Tools and topics |
-|---|---|
-| Security testing | Nessus, Burp Suite, vulnerability assessment, web application testing |
-| Security operations | Splunk, IBM QRadar, SentinelOne, alert monitoring and investigation |
-| Engineering | Python, FastAPI, SQL, REST APIs, Docker, Next.js |
-| AI security | Prompt-injection testing, LLM security evaluation, MCP security experiments |
-| Governance and risk | ISO/IEC 27001, ISO/IEC 42001 concepts, NIST AI RMF |
+### ITHRAVEX — Cybersecurity Detection Platform
+
+An independently developed cybersecurity product currently under local development. The initial implemented capability is URL phishing detection through a FastAPI backend and a Next.js interface.
+
+**Current engineering scope**
+- URL detection API with a versioned machine-learning pipeline and configurable decision threshold.
+- Model input validation and explicit response disclaimers.
+- Scan-record persistence with model and dataset provenance fields being added to support traceability.
+- Frontend URL-scanning workflow and backend health monitoring.
+
+**Current status and limitations**
+- Active development; not presented as a production-ready or publicly available service.
+- Detection scores are model outputs, not calibrated probabilities or guarantees that a URL is safe.
+- Performance claims must be tied to the documented dataset, test split and evaluation methodology.
+- Authentication, persistence, deployment, security hardening and operational validation remain part of the development work.
+
+Source code is not linked here because a public ITHRAVEX repository has not yet been verified.
+
+---
 
 ## Featured projects
 
@@ -58,6 +70,16 @@ A fictional healthcare SaaS case study covering draft ISMS scope, asset inventor
 An experimental project with separate email-spam and URL-phishing classification tasks. Spam classification is not represented as phishing-email detection; model performance must be interpreted using the dataset and evaluation details.
 
 [View repository](https://github.com/ajaykumar76/ai-phishing-detector)
+
+## Technical areas
+
+| Area | Tools and topics |
+|---|---|
+| Security testing | Nessus, Burp Suite, vulnerability assessment, web application testing |
+| Security operations | Splunk, IBM QRadar, SentinelOne, alert monitoring and investigation |
+| Engineering | Python, FastAPI, SQL, REST APIs, Docker, Next.js |
+| AI security | Prompt-injection testing, LLM security evaluation, MCP security experiments |
+| Governance and risk | ISO/IEC 27001, ISO/IEC 42001 concepts, NIST AI RMF |
 
 ## Education
 
