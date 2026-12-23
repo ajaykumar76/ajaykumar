@@ -1,9 +1,11 @@
 # Ajay Kumar S.
-### Cybersecurity Analyst | Security Engineering | AI Security & Governance
+### Cybersecurity Analyst | AI Security | IT Risk & Governance
 
-Cybersecurity professional with experience in vulnerability assessment, web application security testing, infrastructure penetration testing, SOC monitoring and incident investigation. Currently pursuing an MSc in IT Management & Cybersecurity at GBS Malta while developing independent projects in security engineering, AI security and information security governance.
+Cybersecurity professional with approximately 2 years and 5 months of experience as an Associate Security Analyst, including vulnerability assessment, web application and infrastructure security testing, SOC monitoring, incident investigation and SOX-related security testing.
 
-This portfolio distinguishes professional experience from independent experiments, educational simulations and software under development. Project results are reported with their evaluation context and limitations.
+Currently pursuing an MSc in IT Management & Cybersecurity at GBS Malta. Building independently documented projects across security operations, detection engineering, AI security and governance. Open to suitable cybersecurity, security testing, AI security and IT risk/GRC internship opportunities.
+
+> **Portfolio integrity:** Professional employment, independent experiments, fictional simulations and software under development are identified separately. Project metrics are reported with their dataset, test design and limitations. A passing test or simulated assessment is not evidence of production readiness, certification or real client audit experience.
 
 ---
 
@@ -17,69 +19,72 @@ This portfolio distinguishes professional experience from independent experiment
 - Supported SOC monitoring and incident investigation.
 - Worked on SOX-related vulnerability assessment and security control testing activities.
 
-## Featured product
-
-### ITHRAVEX — Cybersecurity Detection Platform
-
-An independently developed cybersecurity product currently under local development. The initial implemented capability is URL phishing detection through a FastAPI backend and a Next.js interface.
-
-**Current engineering scope**
-- URL detection API with a versioned machine-learning pipeline and configurable decision threshold.
-- Model input validation and explicit response disclaimers.
-- Scan-record persistence with model and dataset provenance fields being added to support traceability.
-- Frontend URL-scanning workflow and backend health monitoring.
-
-**Current status and limitations**
-- Active development; not presented as a production-ready or publicly available service.
-- Detection scores are model outputs, not calibrated probabilities or guarantees that a URL is safe.
-- Performance claims must be tied to the documented dataset, test split and evaluation methodology.
-- Authentication, persistence, deployment, security hardening and operational validation remain part of the development work.
-
-Source code is not linked here because a public ITHRAVEX repository has not yet been verified.
-
 ---
 
 ## Featured projects
 
-### AI Security & Governance Lab
-Controlled experiments covering prompt-injection testing, Garak-based local LLM assessment, threat modelling, secure MCP development and synthetic smart-contract source analysis.
+These projects are independent portfolio work, not client engagements.
 
-[View repository](https://github.com/ajaykumar76/ai-security-governance-lab)
+### Security operations and detection
 
-### CIC-IDS2017 Honest Evaluation
-Examines how random train/test splits can inflate intrusion-detection metrics compared with more time-aware and attack-family-aware evaluation. Documents dataset limitations and feature-ablation findings.
+**[Wazuh AI SOC Triage Agent](https://github.com/ajaykumar76/wazuh-triage-agent-with-guardrails-and-evaluation)**  
+Human-in-the-loop SIEM alert triage using Wazuh and a local LLM, with deterministic guardrails and evaluation. The measured alert set is small and synthetic; it does not establish production detection performance.
 
-[View repository](https://github.com/ajaykumar76/cic-ids2017-honest-eval)
+**[CIC-IDS2017 Honest Evaluation](https://github.com/ajaykumar76/cic-ids2017-honest-eval)**  
+Examines how intrusion-detection performance changes under different data-splitting strategies and attack-family evaluation. Results are dataset- and split-specific; the time-aware analysis uses dataset row order as a proxy and has that limitation documented.
 
-### Human-in-the-Loop SIEM Alert Triage
-A Wazuh and local-LLM experiment with deterministic guardrails and analyst approval. Evaluation uses a small synthetic alert set; the reported results are not evidence of production detection performance.
+**[Adversarial IDS Robustness](https://github.com/ajaykumar76/adversarial-ids-robustness)**  
+Explores domain-constrained evasion of a network intrusion-detection model and evaluates adversarial training as a defence. Findings are limited to the selected dataset, model and perturbation assumptions.
 
-[View repository](https://github.com/ajaykumar76/wazuh-triage-agent-with-guardrails-and-evaluation)
+### AI security
 
-### HDFS Log Anomaly Detection
-Compares event-count anomaly detection with an LSTM-based sequence approach on HDFS logs. The README explicitly documents test-set threshold tuning, which makes the reported tuned results optimistic.
+**[AI Security & Governance Lab](https://github.com/ajaykumar76/ai-security-governance-lab)**  
+A collection of controlled experiments covering prompt injection, Garak-based local LLM assessment, STRIDE threat modelling, secure MCP server development and synthetic smart-contract analysis. Some hardening and validation tasks remain open.
 
-[View repository](https://github.com/ajaykumar76/hdfs-log-anomaly-detection)
+**[Prompt Injection Defense](https://github.com/ajaykumar76/prompt-injection-defense)**  
+Measures attack success against an undefended assistant and layered mitigations, including a separately written held-out attack set. Results are specific to the test application and attack corpus.
 
-### Simulated ISO/IEC 27001 ISMS Portfolio
-A fictional healthcare SaaS case study covering draft ISMS scope, asset inventory, risk records, Statement of Applicability preparation, evidence planning and simulated audit/CAPA documentation. It is not a real client engagement or operational ISMS.
+**[NIST AI RMF Governance Gap Checker](https://github.com/ajaykumar76/nist-ai-rmf-gap-checker)**  
+A local document-screening prototype that retrieves evidence for selected NIST AI RMF subcategories. It is not an official NIST tool or an automated compliance decision system; human review is required.
 
-[View repository](https://github.com/ajaykumar76/simulated-iso-27001-isms-portfolio)
+### IT risk, GRC and AI governance
 
-### AI Phishing & Spam Detection
-An experimental project with separate email-spam and URL-phishing classification tasks. Spam classification is not represented as phishing-email detection; model performance must be interpreted using the dataset and evaluation details.
+**[Simulated ISO/IEC 27001 ISMS Portfolio](https://github.com/ajaykumar76/simulated-iso-27001-isms-portfolio)**  
+Fictional healthcare SaaS case study with draft scope, asset inventory, risk registers, treatment planning, selected SoA controls, evidence tracking and simulated audit/CAPA records. It is not a real client engagement, operational ISMS or certification audit.
 
-[View repository](https://github.com/ajaykumar76/ai-phishing-detector)
+**[Simulated ISO/IEC 42001 AIMS Portfolio](https://github.com/ajaykumar76/simulated-iso-42001-aisms-portfolio)**  
+Fictional AI recruitment SaaS case study covering AI inventory, risk and impact assessment, supplier records and proposed audit activities. Some records were reconstructed as illustrative examples and require review; no operational implementation, audit execution or conformity is claimed.
+
+**[GRC Policy Mapper](https://github.com/ajaykumar76/grc-policy-mapper)** · **[CSF 2.0 Control Crosswalk Mapper](https://github.com/ajaykumar76/crosswalk-mapper)**  
+Research prototypes that retrieve candidate control mappings for human review. They do not produce audit conclusions or compliance verdicts.
+
+---
+
+## ITHRAVEX — cybersecurity product under development
+
+ITHRAVEX is an independently developed cybersecurity application. Its current development includes a FastAPI backend and Next.js frontend, with URL phishing-detection functionality.
+
+**Status and limitations**
+- The source repository is private and is not available for public code review.
+- It is an active development project, not a production-ready public service.
+- Model scores are outputs of the selected model, not calibrated probabilities or guarantees that a URL is safe.
+- Authentication, persistence, deployment, security hardening and operational validation must be assessed against the current release before making stronger claims.
+
+---
 
 ## Technical areas
 
 | Area | Tools and topics |
 |---|---|
-| Security testing | Nessus, Burp Suite, vulnerability assessment, web application testing |
-| Security operations | Splunk, IBM QRadar, SentinelOne, alert monitoring and investigation |
+| Security testing | Nessus, Burp Suite, web application testing, vulnerability assessment |
+| Security operations | Wazuh, Splunk, Windows event investigation, alert triage |
 | Engineering | Python, FastAPI, SQL, REST APIs, Docker, Next.js |
-| AI security | Prompt-injection testing, LLM security evaluation, MCP security experiments |
-| Governance and risk | ISO/IEC 27001, ISO/IEC 42001 concepts, NIST AI RMF |
+| AI security | Prompt-injection testing, LLM evaluation, Garak, MCP security experiments |
+| Governance and risk | ISO/IEC 27001, ISO/IEC 42001, NIST AI RMF, risk registers, control mapping |
+
+Skills listed reflect a mix of professional exposure and independent project use; they should not be read as equal levels of production proficiency.
+
+---
 
 ## Education
 
@@ -91,14 +96,18 @@ An experimental project with separate email-spam and URL-phishing classification
 - ISO/IEC 42001:2023 Lead Auditor
 - ISO/IEC 27001 Lead Auditor
 
-## Portfolio integrity
+The certifications do not imply that I have conducted independent third-party audits or certified an organisation.
 
-- Professional experience is separated from independent project work.
-- Simulated ISMS and AI governance records are educational case studies, not real audits or client implementations.
-- Proposed controls, draft records and simulated test outcomes are not described as implemented or independently verified.
-- Model metrics are dataset- and methodology-specific. They are not guarantees of real-world detection performance.
-- Products under local development are not presented as publicly available or production-ready services.
+---
 
-## Connect
+## More projects
+
+- [HDFS Log Anomaly Detection](https://github.com/ajaykumar76/hdfs-log-anomaly-detection)
+- [Model Card Documentation Checker](https://github.com/ajaykumar76/model-card-checker)
+- [GDPR Article 13 Policy Checker](https://github.com/ajaykumar76/gdpr-policy-checker)
+- [AI Risk Register](https://github.com/ajaykumar76/ai-risk-register)
+- [EU AI Act Classifier](https://github.com/ajaykumar76/eu-ai-act-classifier)
+
+## Contact
 
 - [GitHub repositories](https://github.com/ajaykumar76?tab=repositories)
